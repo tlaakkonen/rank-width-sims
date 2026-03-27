@@ -1,0 +1,12 @@
+[package]
+name = "rank-sims"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bitgauss = "0.3.4"
+indicatif = "0.18.4"
+petgraph = "0.8.3"
+quizx = "0.3.0"
+rand = "0.10.0"
+rayon = "1.11.0"
